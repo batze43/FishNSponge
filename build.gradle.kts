@@ -6,7 +6,7 @@ import java.net.URL
 
 plugins {
 	id("maven-publish")
-	id("fabric-loom") version "1.13.3"
+	id("fabric-loom") version "1.15.3"
 	id("babric-loom-extension") version "1.13.3"
 }
 
