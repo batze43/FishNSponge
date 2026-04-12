@@ -1,4 +1,4 @@
-# This mod makes slimes only spawn in the dark sports of slime chunks.
+# This mod makes stone drop an extra cookie occasionally.
 
-## Hi, I am Bat, this is my third mod. It is quite small and simple,
+## Hi, I am Bat, this is my fifth mod. It is quite small and simple,
 ## I still hope you like it. ^^
