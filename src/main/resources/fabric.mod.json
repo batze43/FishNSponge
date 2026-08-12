@@ -1,21 +1,22 @@
 {
   "schemaVersion": 1,
-  "id": "luckycookie",
+  "id": "fish_n_sponge",
   "version": "1.0.0",
 
-  "name": "LuckyCookie",
-  "description": "This mod makes stone drop extra an cookie occasionally.",
+  "name": "FishNSponge",
+  "description": "This mod makes fishing more interesting.",
   "authors": [
     "Batze"
   ],
 
   "license": "MIT",
-  "icon": "assets/luckycookie/icon.png",
+  "icon": "assets/fishnsponge/icon.png",
 
   "environment": "*",
   "entrypoints": {
     "stationapi:event_bus": [
-      "io.github.batze43.luckycookie.events.init.InitListener"
+      "io.github.batze43.fishnsponge.events.init.InitListener",
+      "io.github.batze43.fishnsponge.events.init.RecipeListener"
     ],
     "stationapi:event_bus_client": [
     ],
@@ -23,7 +24,7 @@
     ]
   },
   "mixins": [
-    "luckycookie.mixins.json"
+    "fishnsponge.mixins.json"
   ],
 
   "depends": {
